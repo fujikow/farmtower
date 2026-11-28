@@ -158,6 +158,7 @@ function showContent() {
         sessionStorage.setItem('anbu_cleaned', '1');
         cleanExpiredTowers();
     }
+    if (typeof maybeOfferWeeklyBackup === 'function') maybeOfferWeeklyBackup();
 }
 
 function togglePasswordVisibility() {

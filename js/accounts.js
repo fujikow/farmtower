@@ -829,6 +829,7 @@ function renderSessionChrome() {
         closeOverwriteModal();
         closeAllianceModal();
         closeAnalysisModal();
+        if (typeof closeBackupModal === 'function') closeBackupModal();
         renderRegistrarRanking();
         renderOverwriteReport();
         renderAllianceReport();
@@ -886,6 +887,14 @@ function renderSessionChrome() {
         analysisButton.textContent = getTranslation('btn_analysis');
         analysisButton.addEventListener('click', openAnalysisModal);
         host.append(analysisButton);
+        const backupButton = document.createElement('button');
+        backupButton.type = 'button';
+        backupButton.className = 'btn-account';
+        backupButton.textContent = getTranslation('btn_backup');
+        backupButton.addEventListener('click', () => {
+            if (typeof openBackupModal === 'function') openBackupModal();
+        });
+        host.append(backupButton);
     }
     host.append(accountButton);
     syncEditorColumn();

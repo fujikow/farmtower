@@ -2623,3 +2623,25 @@ tr.row-best {
     -webkit-text-fill-color: transparent;
     background-clip: text;
 }
+
+.backup-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 8px;
+}
+
+.backup-actions .btn,
+.backup-actions .btn-account {
+    flex: 1 1 180px;
+}
+
+.backup-actions .btn-account {
+    background: #fff;
+    color: #0d6efd;
+    border: 2px solid #0d6efd;
+}
+
+.backup-actions button:disabled {
+    opacity: 0.55;
+}
